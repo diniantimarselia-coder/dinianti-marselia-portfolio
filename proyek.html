@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek &amp; Inisiatif — Dinianti Marselia</title>
+  <meta name="description" content="Portofolio proyek dan inisiatif IT Project Delivery Management, infrastruktur & keamanan TI perbankan, serta proyek akademik Informatika Dinianti Marselia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="DM Logo" class="brand-logo">
+        <span class="brand-name-text">Dinianti Marselia</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Beranda</a>
+        <a href="profil.html" class="nav-link" data-i18n="nav_profile">Profil</a>
+        <div class="nav-item">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">
+            <span data-i18n="nav_works">Karya</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="publikasi.html" data-i18n="nav_publications">Publikasi &amp; Paper</a>
+            <a href="proyek.html" class="active" data-i18n="nav_projects">Proyek &amp; Inisiatif</a>
+            <a href="artikel.html" data-i18n="nav_articles">Artikel &amp; Catatan</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">
+            <span data-i18n="nav_academic">Akademik</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="sertifikat.html" data-i18n="nav_certificates">Sertifikat</a>
+            <a href="https://independent.academia.edu/MarseliaDinianti" target="_blank" rel="noopener noreferrer">Academia.edu ↗</a>
+          </div>
+        </div>
+        <a href="kontak.html" class="nav-link" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-utilities">
+        <div class="lang-switcher" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ubah tema"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Beranda</a>
+          <span>/</span>
+          <span data-i18n="nav_projects">Proyek &amp; Inisiatif</span>
+        </nav>
+        <h1 data-i18n="proj_page_title">Proyek &amp; Inisiatif</h1>
+        <p data-i18n="proj_page_sub">
+          Ringkasan lingkup pengiriman proyek TI perbankan, inisiatif tata kelola data, serta proyek akademik di bidang Teknik Informatika.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band alt">
+      <div class="container" data-filter-root>
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="delivery">IT Delivery &amp; Infra</button>
+            <button type="button" class="filter-btn" data-filter="data">Data &amp; BI</button>
+            <button type="button" class="filter-btn" data-filter="academic">Akademik</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.85rem;">
+            <input type="search" class="search-input" placeholder="Cari proyek..." aria-label="Cari proyek">
+            <span class="filter-count" data-unit="proyek">6 proyek</span>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card info-card" data-category="delivery">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill brand">IT Delivery &amp; Infra</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">Perbankan Swasta · Aktif</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Pengelolaan Delivery Proyek Infrastruktur TI Perbankan</h3>
+            <p style="font-size:0.89rem;">
+              Mengkoordinasikan perencanaan, jadwal implementasi, dependensi lintas tim, dan pelaporan status proyek pada ranah IT Infrastructure &amp; Operations agar setiap inisiatif memenuhi target SLA dan kesiapan operasional.
+            </p>
+            <div class="pill-list" style="margin-bottom:0;">
+              <span class="pill">Project Delivery</span>
+              <span class="pill">Change Management</span>
+              <span class="pill">IT Operations</span>
+            </div>
+          </article>
+
+          <article class="card info-card" data-category="delivery">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill gold">Security &amp; Governance</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">Perbankan Swasta · Aktif</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Inisiatif Penguatan IT Security &amp; Kesiapan Audit</h3>
+            <p style="font-size:0.89rem;">
+              Mendukung orkestrasi implementasi kontrol keamanan TI, dokumentasi bukti kepatuhan, serta penyelarasan proses operasional terhadap persyaratan audit internal maupun regulasi perbankan.
+            </p>
+            <div class="pill-list" style="margin-bottom:0;">
+              <span class="pill">IT Security</span>
+              <span class="pill">SOX Controls</span>
+              <span class="pill">Risk &amp; Compliance</span>
+            </div>
+          </article>
+
+          <article class="card info-card" data-category="data">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill brand">Data &amp; SQL</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">2025 · Riset</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Optimalisasi EDS SQL untuk Konsistensi Data &amp; Audit SOX</h3>
+            <p style="font-size:0.89rem;">
+              Studi perancangan optimasi query dan validasi konsistensi pada Enterprise Data Store (EDS) guna mendukung keandalan pelaporan keuangan dan kepatuhan audit Sarbanes-Oxley (SOX).
+            </p>
+            <div class="pub-actions">
+              <a href="https://www.academia.edu/145393096/Optimalisasi_EDS_SQL_untuk_Konsistensi_Data_dan_Kepatuhan_Audit_SOX" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Lihat Paper ↗</a>
+              <span class="pill">EDS SQL</span>
+              <span class="pill">SOX Audit</span>
+            </div>
+          </article>
+
+          <article class="card info-card" data-category="data">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill gold">Business Intelligence</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">2025 · Riset</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Dashboard Visualisasi Data Tableau untuk MIS Perbankan</h3>
+            <p style="font-size:0.89rem;">
+              Kajian eksploratif penerapan Tableau dalam sistem informasi manajemen (MIS) perbankan untuk mempercepat pembacaan metrik kinerja dan meningkatkan kualitas pengambilan keputusan manajerial.
+            </p>
+            <div class="pub-actions">
+              <a href="https://www.academia.edu/144737253/Eksplorasi_Peran_Data_Visualization_Tableau_dalam_Peningkatan_Kualitas_Keputusan_Manajerial_MIS_Perbankan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Lihat Paper ↗</a>
+              <span class="pill">Tableau</span>
+              <span class="pill">MIS</span>
+            </div>
+          </article>
+
+          <article class="card info-card" data-category="academic">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill brand">Akademik · FTII UHAMKA</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">2025</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Studi &amp; Presentasi Sistem Basis Data, Sistem Operasi &amp; Struktur Data</h3>
+            <p style="font-size:0.89rem;">
+              Pengembangan dokumentasi materi dan presentasi teknis informatika mencakup manajemen memori virtual (paging &amp; segmentasi), perancangan basis data relasional, teori bahasa automata, dan pemrograman C++.
+            </p>
+            <div class="pill-list" style="margin-bottom:0;">
+              <span class="pill">Database Systems</span>
+              <span class="pill">Operating Systems</span>
+              <span class="pill">C++ &amp; Automata</span>
+            </div>
+          </article>
+
+          <article class="card info-card" data-category="academic">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.7rem;">
+              <span class="pill gold">Konferensi · InSight 2025</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:600;">2025 · UHAMKA</span>
+            </div>
+            <h3 style="font-size:1.12rem;">Kolaborasi Kajian Teknologi Digital dalam Pendidikan Kesehatan</h3>
+            <p style="font-size:0.89rem;">
+              Kontribusi tim peneliti dalam konferensi internasional InSight 2025 di UHAMKA mengenai peran transformasi teknologi digital dalam meningkatkan efektivitas pendidikan ilmu kesehatan.
+            </p>
+            <div class="pill-list" style="margin-bottom:0;">
+              <span class="pill">Digital Education</span>
+              <span class="pill">InSight 2025</span>
+              <span class="pill">Research Team</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo.svg" alt="DM Logo" class="brand-logo">
+            <h3>Dinianti Marselia</h3>
+          </div>
+          <p class="footer-bio" data-i18n="footer_bio">
+            Mahasiswi Teknik Informatika FTII UHAMKA dan Project Delivery Management — IT Infrastructure, Security &amp; Operations di perbankan swasta, Jakarta.
+          </p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer_nav">NAVIGASI</div>
+          <div class="footer-links">
+            <a href="index.html" data-i18n="nav_home">Beranda</a>
+            <a href="profil.html" data-i18n="nav_profile">Profil</a>
+            <a href="publikasi.html" data-i18n="nav_publications">Publikasi &amp; Paper</a>
+            <a href="proyek.html" data-i18n="nav_projects">Proyek &amp; Inisiatif</a>
+            <a href="artikel.html" data-i18n="nav_articles">Artikel &amp; Catatan</a>
+            <a href="sertifikat.html" data-i18n="nav_certificates">Sertifikat</a>
+            <a href="kontak.html" data-i18n="nav_contact">Kontak</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer_academic">AKADEMIK &amp; KARYA</div>
+          <div class="footer-links">
+            <a href="https://independent.academia.edu/MarseliaDinianti" target="_blank" rel="noopener noreferrer">Academia.edu Profile ↗</a>
+            <a href="publikasi.html">Publikasi &amp; Paper</a>
+            <a href="https://uhamka.ac.id/" target="_blank" rel="noopener noreferrer">UHAMKA ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 Dinianti Marselia. Seluruh hak cipta dilindungi.</span>
+        <span data-i18n="footer_loc">Jakarta, Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

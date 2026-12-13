@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sertifikat &amp; Pelatihan — Dinianti Marselia</title>
+  <meta name="description" content="Daftar sertifikat, partisipasi konferensi, dan pelatihan profesional Dinianti Marselia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="DM Logo" class="brand-logo">
+        <span class="brand-name-text">Dinianti Marselia</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Beranda</a>
+        <a href="profil.html" class="nav-link" data-i18n="nav_profile">Profil</a>
+        <div class="nav-item">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">
+            <span data-i18n="nav_works">Karya</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="publikasi.html" data-i18n="nav_publications">Publikasi &amp; Paper</a>
+            <a href="proyek.html" data-i18n="nav_projects">Proyek &amp; Inisiatif</a>
+            <a href="artikel.html" data-i18n="nav_articles">Artikel &amp; Catatan</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">
+            <span data-i18n="nav_academic">Akademik</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="sertifikat.html" class="active" data-i18n="nav_certificates">Sertifikat</a>
+            <a href="https://independent.academia.edu/MarseliaDinianti" target="_blank" rel="noopener noreferrer">Academia.edu ↗</a>
+          </div>
+        </div>
+        <a href="kontak.html" class="nav-link" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-utilities">
+        <div class="lang-switcher" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ubah tema"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Beranda</a>
+          <span>/</span>
+          <span data-i18n="nav_certificates">Sertifikat</span>
+        </nav>
+        <h1 data-i18n="cert_page_title">Sertifikat &amp; Pelatihan</h1>
+        <p data-i18n="cert_page_sub">
+          Rekam jejak pelatihan, partisipasi konferensi akademik, dan pengembangan kompetensi profesional.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band alt">
+      <div class="container" data-filter-root>
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="conference">Konferensi</button>
+            <button type="button" class="filter-btn" data-filter="governance">IT Governance &amp; Delivery</button>
+            <button type="button" class="filter-btn" data-filter="data">Data &amp; BI</button>
+          </div>
+          <span class="filter-count" data-unit="sertifikat">4 sertifikat</span>
+        </div>
+
+        <div class="grid-2">
+          <!-- Real conference entry -->
+          <article class="card cert-card" data-category="conference">
+            <div class="cert-icon-box gold">INS</div>
+            <div>
+              <h3 style="font-size:1.02rem;margin-bottom:0.25rem;">Presenter / Co-Author — InSight 2025 International Conference</h3>
+              <div class="cert-meta">Universitas Muhammadiyah Prof. DR. HAMKA · 2025 · Konferensi</div>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm"
+                  data-cert-preview
+                  data-title="InSight 2025 International Conference"
+                  data-issuer="Universitas Muhammadiyah Prof. DR. HAMKA (UHAMKA)"
+                  data-year="2025"
+                  data-cat="Konferensi Internasional"
+                  data-desc="Kontribusi penulisan karya ilmiah berjudul 'The Role of Digital Technologies in Health Science Education' pada International Conference on Healthcare Safety and Health Education (InSight 2025).">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Customizable slots for user's real certificates -->
+          <article class="card cert-card" data-category="governance">
+            <div class="cert-icon-box">PM</div>
+            <div>
+              <h3 style="font-size:1.02rem;margin-bottom:0.25rem;">IT Project Delivery &amp; Change Management *(Slot Template)*</h3>
+              <div class="cert-meta">Lembaga Pelatihan / Sertifikasi · 2025 · IT Governance</div>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm"
+                  data-cert-preview
+                  data-title="IT Project Delivery & Change Management"
+                  data-issuer="Isi Nama Penerbit Sertifikat Anda"
+                  data-year="2025"
+                  data-cat="IT Governance & Delivery"
+                  data-desc="Slot ini siap diisi dengan sertifikat pelatihan atau sertifikasi profesional Anda (misal PMP, ITIL, Scrum, atau pelatihan internal perbankan).">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card cert-card" data-category="governance">
+            <div class="cert-icon-box gold">SOX</div>
+            <div>
+              <h3 style="font-size:1.02rem;margin-bottom:0.25rem;">IT Security, Risk &amp; SOX Audit Controls *(Slot Template)*</h3>
+              <div class="cert-meta">Lembaga Pelatihan / Sertifikasi · 2025 · IT Governance</div>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm"
+                  data-cert-preview
+                  data-title="IT Security, Risk & SOX Audit Controls"
+                  data-issuer="Isi Nama Penerbit Sertifikat Anda"
+                  data-year="2025"
+                  data-cat="IT Security & Compliance"
+                  data-desc="Slot ini siap diganti dengan sertifikat keamanan informasi, audit TI, atau kepatuhan perbankan yang Anda miliki.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card cert-card" data-category="data">
+            <div class="cert-icon-box">SQL</div>
+            <div>
+              <h3 style="font-size:1.02rem;margin-bottom:0.25rem;">SQL Data Management &amp; Tableau Visualization *(Slot Template)*</h3>
+              <div class="cert-meta">Lembaga Pelatihan / Sertifikasi · 2025 · Data &amp; BI</div>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm"
+                  data-cert-preview
+                  data-title="SQL Data Management & Tableau Visualization"
+                  data-issuer="Isi Nama Penerbit Sertifikat Anda"
+                  data-year="2025"
+                  data-cat="Data & Business Intelligence"
+                  data-desc="Slot ini siap diganti dengan sertifikat pelatihan SQL, basis data enterprise, maupun visualisasi data Tableau milik Anda.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="certModalTitle">Preview Sertifikat</h3>
+        <button type="button" class="modal-close" id="certModalClose" aria-label="Tutup">×</button>
+      </div>
+      <div class="modal-body" id="certModalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo.svg" alt="DM Logo" class="brand-logo">
+            <h3>Dinianti Marselia</h3>
+          </div>
+          <p class="footer-bio" data-i18n="footer_bio">
+            Mahasiswi Teknik Informatika FTII UHAMKA dan Project Delivery Management — IT Infrastructure, Security &amp; Operations di perbankan swasta, Jakarta.
+          </p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer_nav">NAVIGASI</div>
+          <div class="footer-links">
+            <a href="index.html" data-i18n="nav_home">Beranda</a>
+            <a href="profil.html" data-i18n="nav_profile">Profil</a>
+            <a href="publikasi.html" data-i18n="nav_publications">Publikasi &amp; Paper</a>
+            <a href="proyek.html" data-i18n="nav_projects">Proyek &amp; Inisiatif</a>
+            <a href="artikel.html" data-i18n="nav_articles">Artikel &amp; Catatan</a>
+            <a href="sertifikat.html" data-i18n="nav_certificates">Sertifikat</a>
+            <a href="kontak.html" data-i18n="nav_contact">Kontak</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer_academic">AKADEMIK &amp; KARYA</div>
+          <div class="footer-links">
+            <a href="https://independent.academia.edu/MarseliaDinianti" target="_blank" rel="noopener noreferrer">Academia.edu Profile ↗</a>
+            <a href="publikasi.html">Publikasi &amp; Paper</a>
+            <a href="https://uhamka.ac.id/" target="_blank" rel="noopener noreferrer">UHAMKA ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 Dinianti Marselia. Seluruh hak cipta dilindungi.</span>
+        <span data-i18n="footer_loc">Jakarta, Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
