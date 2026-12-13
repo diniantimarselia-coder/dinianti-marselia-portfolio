@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" width="420" height="500" role="img" aria-label="Dinianti Marselia Portrait Placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173a6f"/>
+      <stop offset="55%" stop-color="#234f95"/>
+      <stop offset="100%" stop-color="#2c5fa8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="rgba(224,185,90,0.30)"/>
+      <stop offset="100%" stop-color="rgba(224,185,90,0)"/>
+    </radialGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c165"/>
+      <stop offset="100%" stop-color="#a8782a"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="500" fill="url(#bgGrad)"/>
+  <rect width="420" height="500" fill="url(#glow)"/>
+  <!-- Subtle architectural grid -->
+  <g opacity="0.09" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="100" x2="420" y2="100"/>
+    <line x1="0" y1="200" x2="420" y2="200"/>
+    <line x1="0" y1="300" x2="420" y2="300"/>
+    <line x1="0" y1="400" x2="420" y2="400"/>
+    <line x1="105" y1="0" x2="105" y2="500"/>
+    <line x1="210" y1="0" x2="210" y2="500"/>
+    <line x1="315" y1="0" x2="315" y2="500"/>
+  </g>
+  <!-- Decorative rings -->
+  <circle cx="210" cy="185" r="118" fill="none" stroke="rgba(229,193,101,0.35)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="210" cy="185" r="90" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Minimalist executive silhouette -->
+  <circle cx="210" cy="168" r="46" fill="rgba(255,255,255,0.92)"/>
+  <path d="M112 360 C112 288 156 250 210 250 C264 250 308 288 308 360 L308 420 L112 420 Z" fill="rgba(255,255,255,0.92)"/>
+  <!-- Blazer lapel accent -->
+  <path d="M180 256 L210 315 L240 256" fill="none" stroke="#234f95" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="210" cy="336" r="5" fill="url(#goldAccent)"/>
+  <!-- Monogram badge -->
+  <rect x="135" y="425" width="150" height="36" rx="18" fill="rgba(10,17,32,0.45)" stroke="rgba(229,193,101,0.55)" stroke-width="1.2"/>
+  <text x="210" y="448" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#f7efdb">DINIANTI MARSELIA</text>
+</svg>
