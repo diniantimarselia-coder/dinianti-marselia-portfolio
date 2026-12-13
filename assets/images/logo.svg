@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="DM Monogram">
   <defs>
     <linearGradient id="dmBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#173a6f"/>
-      <stop offset="100%" stop-color="#234f95"/>
+      <stop offset="0%" stop-color="#3b174d"/>
+      <stop offset="55%" stop-color="#6d2875"/>
+      <stop offset="100%" stop-color="#c7467b"/>
     </linearGradient>
-    <linearGradient id="dmGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e0b95a"/>
-      <stop offset="100%" stop-color="#a8782a"/>
+    <linearGradient id="dmRose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8c9"/>
+      <stop offset="100%" stop-color="#d8568b"/>
     </linearGradient>
   </defs>
-  <circle cx="40" cy="40" r="38" fill="url(#dmBg)" stroke="url(#dmGold)" stroke-width="3"/>
-  <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <circle cx="40" cy="40" r="38" fill="url(#dmBg)" stroke="url(#dmRose)" stroke-width="3"/>
+  <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
   <text x="40" y="49" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="#ffffff">DM</text>
 </svg>

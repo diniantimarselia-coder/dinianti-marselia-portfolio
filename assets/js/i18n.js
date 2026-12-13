@@ -17,8 +17,8 @@ window.DM_I18N = {
 
     // Hero
     hero_eyebrow: "INFORMATICS STUDENT · BANKING IT DELIVERY · DATA & SECURITY",
-    hero_title_html: "Bikin proyek IT perbankan tetap <span class=\"gold\">on-track, aman, dan data-driven.</span>",
-    hero_bio: "Hai! Aku Dinianti Marselia — mahasiswi Teknik Informatika di UHAMKA yang juga berkarier di salah satu bank swasta di Jakarta sebagai Project Delivery Management (IT Infrastructure, Security & Operations). Fokusku memastikan inisiatif infrastruktur & keamanan IT berjalan lancar, sekaligus aktif menulis riset tentang EDS SQL, kepatuhan audit SOX, dan visualisasi data pakai Tableau.",
+    hero_title_html: "Mengakselerasi transformasi TI perbankan lewat <span class=\"gold\">delivery yang presisi, aman, dan berbasis data.</span>",
+    hero_bio: "Saya Dinianti Marselia — praktisi Project Delivery Management pada divisi IT Infrastructure, Security & Operations di perbankan swasta Jakarta sekaligus mahasiswi Teknik Informatika FTII UHAMKA. Saya mengawal implementasi infrastruktur dan keamanan TI agar berjalan tepat sasaran, selaras dengan kepatuhan audit (SOX), serta diperkuat riset EDS SQL dan visualisasi data Tableau.",
     hero_cta_pub: "Lihat Publikasi →",
     hero_cta_profile: "Profil Lengkap",
     card_badge: "Banking IT · FTII UHAMKA",
@@ -65,6 +65,20 @@ window.DM_I18N = {
     exp_6_title: "Riset Akademik Informatika",
     exp_6_desc: "Penulisan karya ilmiah, studi sistem basis data, sistem operasi, serta pemanfaatan teknologi digital lintas disiplin di UHAMKA.",
 
+    // Motto & Vision
+    motto_eyebrow: "PERSONAL MOTTO",
+    motto_quote: "“Belajar tanpa henti, eksekusi dengan presisi, dan jaga integritas di setiap baris data maupun proyek yang dijalankan.”",
+    motto_author: "— Dinianti Marselia · Tumbuh di dunia akademik & industri perbankan digital",
+    vision_eyebrow: "ARAH & PRINSIP",
+    vision_title_html: "Visi & <span class=\"gold\">Prinsip Kerja</span>",
+    vision_sub: "Nilai dan semangat yang menuntun langkah saya di bangku kuliah maupun dunia profesional perbankan.",
+    v1_title: "Visi Personal",
+    v1_desc: "Menjadi talenta teknologi perbankan yang memadukan ketangguhan infrastruktur & keamanan TI dengan ketajaman riset dan analitik data.",
+    v2_title: "Misi & Kontribusi",
+    v2_desc: "Mengawal delivery proyek TI secara terukur dan patuh audit, sambil terus menghasilkan karya ilmiah yang relevan dengan kebutuhan industri.",
+    v3_title: "Semangat Bertumbuh",
+    v3_desc: "Konsisten melangkah dari ruang kuliah hingga proyek nyata—percaya bahwa setiap tantangan teknis adalah ruang untuk naik level.",
+
     // Pre-footer CTA
     cta_title: "Tertarik berdiskusi atau berkolaborasi?",
     cta_desc: "Jangan ragu untuk menghubungi saya terkait kolaborasi riset akademik, analitik data, maupun diskusi seputar IT Project Delivery dan tata kelola TI.",
@@ -91,6 +105,7 @@ window.DM_I18N = {
     qi_sector: "Sektor Industri",
     qi_sector_val: "Perbankan Swasta",
     qi_edu: "Institusi Akademik",
+    qi_email: "Email",
     qi_loc: "Lokasi",
     qi_status: "Status",
     qi_status_val: "Aktif Bekerja & Kuliah",
@@ -196,8 +211,8 @@ window.DM_I18N = {
 
     // Hero
     hero_eyebrow: "INFORMATICS STUDENT · BANKING IT DELIVERY · DATA & SECURITY",
-    hero_title_html: "Keeping banking IT projects <span class=\"gold\">on-track, secure, and data-driven.</span>",
-    hero_bio: "Hi! I'm Dinianti Marselia — an Informatics Engineering student at UHAMKA and a Project Delivery Management practitioner in IT Infrastructure, Security & Operations at a private bank in Jakarta. I keep enterprise IT initiatives running smoothly while researching EDS SQL, SOX audit compliance, and Tableau data visualization.",
+    hero_title_html: "Accelerating banking IT transformation through <span class=\"gold\">precise delivery, resilient security, and data intelligence.</span>",
+    hero_bio: "I am Dinianti Marselia — a Project Delivery Management practitioner in IT Infrastructure, Security & Operations at a private bank in Jakarta and an Informatics Engineering student at FTII UHAMKA. I drive mission-critical IT infrastructure and security initiatives with audit-ready governance (SOX), backed by academic research in EDS SQL and Tableau visual analytics.",
     hero_cta_pub: "View Publications →",
     hero_cta_profile: "Full Profile",
     card_badge: "Banking IT · FTII UHAMKA",
@@ -244,6 +259,20 @@ window.DM_I18N = {
     exp_6_title: "Informatics Academic Research",
     exp_6_desc: "Scholarly writing, database systems, operating systems, and interdisciplinary digital technology research at UHAMKA.",
 
+    // Motto & Vision
+    motto_eyebrow: "PERSONAL MOTTO",
+    motto_quote: "“Never stop learning, execute with precision, and uphold integrity in every line of data and every project delivered.”",
+    motto_author: "— Dinianti Marselia · Growing across academia & digital banking",
+    vision_eyebrow: "VISION & PRINCIPLES",
+    vision_title_html: "Vision & <span class=\"gold\">Core Values</span>",
+    vision_sub: "The principles and mindset guiding my journey across university research and banking technology delivery.",
+    v1_title: "Personal Vision",
+    v1_desc: "To grow as a banking technology leader who bridges resilient IT infrastructure & security with data-driven research and analytics.",
+    v2_title: "Mission & Impact",
+    v2_desc: "To drive disciplined, audit-ready IT project delivery while publishing academic research grounded in real enterprise challenges.",
+    v3_title: "Growth Mindset",
+    v3_desc: "Consistently bridging university learning and real-world banking execution—treating every technical challenge as a step to level up.",
+
     // Pre-footer CTA
     cta_title: "Interested in collaborating or connecting?",
     cta_desc: "Feel free to reach out for academic research collaboration, data analytics discussions, or IT Project Delivery & governance exchanges.",
@@ -270,6 +299,7 @@ window.DM_I18N = {
     qi_sector: "Industry",
     qi_sector_val: "Private Banking",
     qi_edu: "University",
+    qi_email: "Email",
     qi_loc: "Location",
     qi_status: "Status",
     qi_status_val: "Working & Studying",
@@ -375,8 +405,8 @@ window.DM_I18N = {
 
     // Hero
     hero_eyebrow: "طالبة هندسة معلوماتية · تقنية البنوك · البيانات والأمن",
-    hero_title_html: "قيادة مشاريع تقنية البنوك لتكون <span class=\"gold\">منظمة، آمنة، وقائمة على البيانات.</span>",
-    hero_bio: "مرحباً! أنا دينيانتي مارسيليا، طالبة هندسة معلوماتية في جامعة UHAMKA وممارسة لإدارة تسليم المشاريع في قسم البنية التحتية والأمن والعمليات التقنية بأحد البنوك الخاصة في جاكرتا. أركز على تنفيذ مشاريع تقنية المعلومات بسلاسة إلى جانب أبحاثي في EDS SQL وتدقيق SOX وTableau.",
+    hero_title_html: "تسريع التحول التقني المصرفي عبر <span class=\"gold\">تسليم دقيق، وأمن متين، وذكاء قائم على البيانات.</span>",
+    hero_bio: "أنا دينيانتي مارسيليا، ممارسة في إدارة تسليم المشاريع بقسم البنية التحتية والأمن والعمليات التقنية في أحد البنوك الخاصة بجاكرتا وطالبة هندسة معلوماتية في جامعة UHAMKA. أقود تنفيذ مشاريع البنية التحتية والأمن التقني بكفاءة وامتثال لمعايير تدقيق SOX، مدعومة بأبحاث في EDS SQL وتحليلات Tableau.",
     hero_cta_pub: "عرض المنشورات ←",
     hero_cta_profile: "الملف الكامل",
     card_badge: "تقنية البنوك · UHAMKA",
@@ -423,6 +453,20 @@ window.DM_I18N = {
     exp_6_title: "البحث الأكاديمي المعلوماتي",
     exp_6_desc: "الأبحاث العلمية وقواعد البيانات وأنظمة التشغيل وتطبيقات التقنية الرقمية في UHAMKA.",
 
+    // Motto & Vision
+    motto_eyebrow: "شعاري الشخصي",
+    motto_quote: "«تعلّم بلا توقف، ونفّذ بدقة، وحافظ على النزاهة في كل بيان ومشروع يُنجز.»",
+    motto_author: "— دينيانتي مارسيليا · نمو مستمر بين الأكاديمية والقطاع المصرفي الرقمي",
+    vision_eyebrow: "الرؤية والمبادئ",
+    vision_title_html: "الرؤية <span class=\"gold\">وقيم العمل</span>",
+    vision_sub: "القيم والمبادئ التي توجه مسيرتي بين الدراسة الجامعية والعمل المهني في القطاع المصرفي.",
+    v1_title: "الرؤية الشخصية",
+    v1_desc: "أن أكون كفاءة تقنية مصرفية تجمع بين متانة البنية التحتية والأمن السيبراني وعمق البحث وتحليل البيانات.",
+    v2_title: "الرسالة والأثر",
+    v2_desc: "قيادة تسليم مشاريع تقنية المعلومات بدقة وامتثال للتدقيق، مع تقديم أبحاث علمية مرتبطة بواقع الصناعة.",
+    v3_title: "عقلية النمو",
+    v3_desc: "الاستمرار في الربط بين الدراسة الجامعية والتطبيق العملي، مع الإيمان بأن كل تحدٍّ تقني هو فرصة للارتقاء.",
+
     // Pre-footer CTA
     cta_title: "هل ترغب في التعاون أو التواصل؟",
     cta_desc: "لا تتردد في التواصل معي للتعاون البحثي الأكاديمي أو النقاش حول تحليلات البيانات وإدارة مشاريع تقنية المعلومات.",
@@ -449,6 +493,7 @@ window.DM_I18N = {
     qi_sector: "القطاع",
     qi_sector_val: "البنوك الخاصة",
     qi_edu: "الجامعة",
+    qi_email: "البريد الإلكتروني",
     qi_loc: "الموقع",
     qi_status: "الحالة",
     qi_status_val: "عمل ودراسة",

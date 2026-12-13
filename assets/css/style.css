@@ -6,28 +6,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --bg: #f6f9fd;
+  --bg: #fdf8fb;
   --surface: #ffffff;
-  --surface-2: #eef4fb;
-  --text: #17233b;
-  --text-2: #4b5b75;
-  --muted: #6b7a94;
-  --border: #dde6f2;
-  --brand: #234f95;
-  --brand-hover: #2f64b3;
-  --brand-soft: #e9f1fb;
-  --accent: #a8782a;
-  --accent-hover: #b8872e;
-  --accent-soft: #f7efdb;
-  --footer-bg: #173a6f;
-  --footer-text: #d9e6fb;
-  --footer-muted: #9fb4d8;
-  --header-bg: rgba(246, 249, 253, 0.86);
+  --surface-2: #f7eef6;
+  --text: #24162c;
+  --text-2: #5a4665;
+  --muted: #7e6889;
+  --border: #ecdeea;
+  --brand: #6d2875;
+  --brand-hover: #83328d;
+  --brand-soft: #f4e6f7;
+  --accent: #c7467b;
+  --accent-hover: #d8568b;
+  --accent-soft: #fdebf3;
+  --footer-bg: #2c1538;
+  --footer-text: #f3e6f7;
+  --footer-muted: #c7b0d4;
+  --header-bg: rgba(253, 248, 251, 0.88);
   --card-glass: rgba(255, 255, 255, 0.94);
-  --photo-ring: rgba(196, 150, 58, 0.45);
-  --shadow-sm: 0 2px 10px rgba(23, 35, 59, 0.05);
-  --shadow-md: 0 10px 30px rgba(23, 35, 59, 0.08);
-  --shadow-lg: 0 18px 44px rgba(23, 35, 59, 0.12);
+  --photo-ring: rgba(199, 70, 123, 0.42);
+  --shadow-sm: 0 2px 10px rgba(44, 21, 56, 0.05);
+  --shadow-md: 0 10px 30px rgba(44, 21, 56, 0.09);
+  --shadow-lg: 0 18px 44px rgba(44, 21, 56, 0.14);
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -36,28 +36,28 @@
 }
 
 html[data-theme="dark"] {
-  --bg: #0a1120;
-  --surface: #101c31;
-  --surface-2: #0c1629;
-  --text: #e8eef8;
-  --text-2: #b7c6db;
-  --muted: #8b9cbb;
-  --border: #1f2c47;
-  --brand: #8db9f0;
-  --brand-hover: #a9c9f5;
-  --brand-soft: rgba(141, 185, 240, 0.12);
-  --accent: #d3a844;
-  --accent-hover: #e0b95a;
-  --accent-soft: rgba(211, 168, 68, 0.14);
-  --footer-bg: #070d18;
-  --footer-text: #dbe6f7;
-  --footer-muted: #8fa4c6;
-  --header-bg: rgba(10, 17, 32, 0.86);
-  --card-glass: rgba(16, 28, 49, 0.92);
-  --photo-ring: rgba(211, 168, 68, 0.35);
-  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
-  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.5);
+  --bg: #120b1a;
+  --surface: #1c1229;
+  --surface-2: #160e21;
+  --text: #f6edf9;
+  --text-2: #cfbddb;
+  --muted: #9e88b0;
+  --border: #312045;
+  --brand: #d396f2;
+  --brand-hover: #e1b2f8;
+  --brand-soft: rgba(211, 150, 242, 0.14);
+  --accent: #f47aa9;
+  --accent-hover: #f898be;
+  --accent-soft: rgba(244, 122, 169, 0.16);
+  --footer-bg: #0c0712;
+  --footer-text: #f1e4f7;
+  --footer-muted: #b098c2;
+  --header-bg: rgba(18, 11, 26, 0.88);
+  --card-glass: rgba(28, 18, 41, 0.92);
+  --photo-ring: rgba(244, 122, 169, 0.35);
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.55);
 }
 
 /* Reset & Base */
@@ -199,23 +199,23 @@ button, input, textarea {
 }
 
 .btn-primary {
-  background-color: var(--brand);
+  background: linear-gradient(135deg, var(--brand) 0%, var(--accent) 100%);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(35, 79, 149, 0.22);
+  box-shadow: 0 8px 22px rgba(109, 40, 117, 0.26);
 }
 
 html[data-theme="dark"] .btn-primary {
-  color: #0a1120;
-  box-shadow: 0 8px 20px rgba(141, 185, 240, 0.18);
+  color: #120b1a;
+  box-shadow: 0 8px 22px rgba(211, 150, 242, 0.22);
 }
 
 .btn-primary:hover {
-  background-color: var(--brand-hover);
+  filter: brightness(1.06);
   color: #ffffff;
 }
 
 html[data-theme="dark"] .btn-primary:hover {
-  color: #0a1120;
+  color: #120b1a;
 }
 
 .btn-outline {
@@ -232,14 +232,14 @@ html[data-theme="dark"] .btn-primary:hover {
 
 .btn-white {
   background-color: #ffffff;
-  color: var(--accent);
+  color: #6d2875;
   font-weight: 700;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
 }
 
 .btn-white:hover {
-  background-color: #fdfbf7;
-  color: #8b601c;
+  background-color: #fdf8fb;
+  color: #a33263;
 }
 
 .btn-sm {
@@ -449,6 +449,17 @@ html[data-theme="dark"] .lang-btn.active {
   padding: 4.2rem 0 4.8rem;
   position: relative;
   overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(244, 122, 169, 0.16), transparent 44%),
+    radial-gradient(circle at 86% 24%, rgba(168, 85, 247, 0.15), transparent 46%),
+    var(--bg);
+}
+
+html[data-theme="dark"] .hero {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(244, 122, 169, 0.12), transparent 45%),
+    radial-gradient(circle at 86% 24%, rgba(168, 85, 247, 0.15), transparent 48%),
+    var(--bg);
 }
 
 .hero-grid {
@@ -702,20 +713,20 @@ html[data-theme="dark"] .lang-btn.active {
 
 .logo-card {
   background-color: #ffffff;
-  color: #17233b;
-  border: 1px solid #dde6f2;
+  color: #24162c;
+  border: 1px solid #ecdeea;
   border-radius: 12px;
   padding: 0.65rem 1.05rem;
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  box-shadow: 0 2px 8px rgba(23, 35, 59, 0.04);
+  box-shadow: 0 2px 8px rgba(44, 21, 56, 0.04);
   transition: transform var(--transition), box-shadow var(--transition);
 }
 
 .logo-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(23, 35, 59, 0.08);
+  box-shadow: 0 8px 20px rgba(109, 40, 117, 0.1);
 }
 
 .logo-badge-icon {
@@ -731,9 +742,9 @@ html[data-theme="dark"] .lang-btn.active {
   flex-shrink: 0;
 }
 
-.logo-badge-icon.navy { background: #e9f1fb; color: #234f95; }
-.logo-badge-icon.gold { background: #f7efdb; color: #a8782a; }
-.logo-badge-icon.teal { background: #e6f5f3; color: #0f6b64; }
+.logo-badge-icon.navy { background: #f4e6f7; color: #6d2875; }
+.logo-badge-icon.gold { background: #fdebf3; color: #c7467b; }
+.logo-badge-icon.teal { background: #efe6fa; color: #5b3286; }
 
 .logo-card-text {
   display: flex;
@@ -745,12 +756,12 @@ html[data-theme="dark"] .lang-btn.active {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #17233b;
+  color: #24162c;
 }
 
 .logo-card-sub {
   font-size: 0.66rem;
-  color: #5d6e8a;
+  color: #6b5578;
 }
 
 /* ==========================================================================
@@ -796,15 +807,15 @@ html[data-theme="dark"] .lang-btn.active {
   display: flex;
   align-items: flex-end;
   padding: 1.1rem;
-  background: linear-gradient(135deg, #173a6f 0%, #234f95 55%, #3469ba 100%);
+  background: linear-gradient(135deg, #3b174d 0%, #6d2875 55%, #c7467b 100%);
 }
 
 .article-thumb.gold-grad {
-  background: linear-gradient(135deg, #1a2d52 0%, #274a85 55%, #a8782a 100%);
+  background: linear-gradient(135deg, #4b1846 0%, #98326a 55%, #e06396 100%);
 }
 
 .article-thumb.slate-grad {
-  background: linear-gradient(135deg, #13294b 0%, #1f487e 60%, #2b6cb0 100%);
+  background: linear-gradient(135deg, #2c1538 0%, #5b2874 60%, #9c49b0 100%);
 }
 
 .article-thumb-pattern {
@@ -932,6 +943,44 @@ html[data-theme="dark"] .lang-btn.active {
 }
 
 /* ==========================================================================
+   Personal Motto Quote Card
+   ========================================================================== */
+.motto-band {
+  padding: 2.5rem 0 1rem;
+}
+
+.motto-card {
+  position: relative;
+  background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem 2.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+html[dir="rtl"] .motto-card {
+  border-left: 1px solid var(--border);
+  border-right: 5px solid var(--accent);
+}
+
+.motto-quote {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(1.18rem, 2.2vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
+  margin: 0 0 0.85rem;
+}
+
+.motto-author {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ==========================================================================
    Pre-Footer Gold CTA Banner
    ========================================================================== */
 .cta-section {
@@ -939,14 +988,14 @@ html[data-theme="dark"] .lang-btn.active {
 }
 
 .cta-banner {
-  background: linear-gradient(135deg, var(--accent) 0%, #926620 100%);
+  background: linear-gradient(135deg, #6d2875 0%, #b83d73 60%, #d4588a 100%);
   border-radius: var(--radius-lg);
   padding: 2.6rem 2.8rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  box-shadow: 0 16px 38px rgba(168, 120, 42, 0.24);
+  box-shadow: 0 16px 38px rgba(109, 40, 117, 0.25);
 }
 
 .cta-banner h2 {
@@ -1004,7 +1053,7 @@ html[data-theme="dark"] .lang-btn.active {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #d3a844;
+  color: #f48fb1;
   margin-bottom: 1rem;
 }
 
@@ -1040,7 +1089,10 @@ html[data-theme="dark"] .lang-btn.active {
    Subpage Header & Breadcrumb
    ========================================================================== */
 .page-hero {
-  background-color: var(--surface-2);
+  background:
+    radial-gradient(circle at 85% 20%, rgba(244, 122, 169, 0.14), transparent 45%),
+    radial-gradient(circle at 12% 80%, rgba(168, 85, 247, 0.12), transparent 45%),
+    var(--surface-2);
   border-bottom: 1px solid var(--border);
   padding: 3rem 0 2.6rem;
 }
@@ -1633,7 +1685,7 @@ textarea.form-control {
   padding: 2.6rem 2rem;
   color: #ffffff;
   margin-bottom: 1.8rem;
-  background: linear-gradient(135deg, #173a6f 0%, #234f95 55%, #a8782a 100%);
+  background: linear-gradient(135deg, #3b174d 0%, #6d2875 55%, #c7467b 100%);
 }
 
 .article-prose p {

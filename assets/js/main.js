@@ -230,7 +230,7 @@
         const email = document.getElementById('cEmail').value.trim();
         const subject = document.getElementById('cSubject').value.trim() || 'Kolaborasi / Pertanyaan';
         const message = document.getElementById('cMessage').value.trim();
-        const targetEmail = contactForm.getAttribute('data-recipient') || 'dinianti.marselia@email.com';
+        const targetEmail = contactForm.getAttribute('data-recipient') || 'dinianti.marselia@uhamka.ac.id';
 
         const body = `Halo Dinianti Marselia,\n\nNama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`;
         window.location.href = `mailto:${encodeURIComponent(targetEmail)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
