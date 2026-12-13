@@ -166,22 +166,39 @@
           const year = btn.getAttribute('data-year') || '';
           const cat = btn.getAttribute('data-cat') || '';
           const desc = btn.getAttribute('data-desc') || '';
+          const img = btn.getAttribute('data-img') || '';
+          const certNo = btn.getAttribute('data-cert-no') || '';
 
           modalTitle.textContent = title;
-          modalBody.innerHTML = `
-            <div class="cert-preview-sheet">
-              <div class="eyebrow" style="margin-bottom:0.4rem;">${cat} · ${year}</div>
-              <h3 style="font-size:1.3rem;margin-bottom:0.5rem;">${title}</h3>
-              <p style="font-size:0.9rem;margin-bottom:0.9rem;">Diberikan kepada <strong style="color:var(--text);">Dinianti Marselia</strong></p>
-              <p style="font-size:0.86rem;color:var(--text-2);max-width:30rem;margin:0 auto 1.1rem;">${desc}</p>
-              <div style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.4rem 0.9rem;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:0.78rem;font-weight:700;">
-                Penerbit: ${issuer}
+          if (img) {
+            modalBody.innerHTML = `
+              <div style="border-radius:12px;overflow:hidden;border:1px solid var(--border);margin-bottom:1rem;background:var(--surface-2);">
+                <img src="${img}" alt="${title}" style="width:100%;height:auto;display:block;">
               </div>
-              <p style="font-size:0.74rem;color:var(--muted);margin-top:1.1rem;margin-bottom:0;">
-                Tip: Anda dapat mengganti preview ini dengan file gambar sertifikat asli di folder <code>assets/images/certs/</code>.
-              </p>
-            </div>
-          `;
+              <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
+                <span class="pill brand">${cat}</span>
+                <span class="pill gold">${year}</span>
+                ${certNo ? `<span class="pill">No: ${certNo}</span>` : ''}
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-2);margin-bottom:0.4rem;">${desc}</p>
+              <p style="font-size:0.82rem;color:var(--muted);margin-bottom:0;"><strong>Penerbit:</strong> ${issuer}</p>
+            `;
+          } else {
+            modalBody.innerHTML = `
+              <div class="cert-preview-sheet">
+                <div class="eyebrow" style="margin-bottom:0.4rem;">${cat} · ${year}</div>
+                <h3 style="font-size:1.3rem;margin-bottom:0.5rem;">${title}</h3>
+                <p style="font-size:0.9rem;margin-bottom:0.9rem;">Diberikan kepada <strong style="color:var(--text);">Dinianti Marselia</strong></p>
+                <p style="font-size:0.86rem;color:var(--text-2);max-width:30rem;margin:0 auto 1.1rem;">${desc}</p>
+                <div style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.4rem 0.9rem;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:0.78rem;font-weight:700;">
+                  Penerbit: ${issuer}
+                </div>
+                <p style="font-size:0.74rem;color:var(--muted);margin-top:1.1rem;margin-bottom:0;">
+                  Tip: Anda dapat mengganti preview ini dengan file gambar sertifikat asli di folder <code>assets/images/certs/</code>.
+                </p>
+              </div>
+            `;
+          }
           modal.classList.add('open');
         });
       });

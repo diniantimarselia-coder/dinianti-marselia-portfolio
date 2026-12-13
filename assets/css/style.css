@@ -478,6 +478,10 @@ html[data-theme="dark"] .lang-btn.active {
   margin-bottom: 1.2rem;
 }
 
+.hero-title .gold {
+  color: var(--accent);
+}
+
 .hero-bio {
   font-size: 0.98rem;
   line-height: 1.75;
@@ -526,126 +530,147 @@ html[data-theme="dark"] .lang-btn.active {
   gap: 0.85rem;
 }
 
-/* Hero Portrait & Orbital Frame */
+/* Hero Portrait — Modern Executive Showcase */
 .hero-visual {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2.2rem 1rem;
+  padding: 1rem 0;
 }
 
-.orbital-wrap {
+.portrait-showcase {
   position: relative;
-  width: 320px;
+  width: 356px;
   max-width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
-.orbital-ring {
+.portrait-backdrop {
   position: absolute;
-  border-radius: 50%;
-  border: 1.5px dashed var(--photo-ring);
-  pointer-events: none;
+  inset: -14px -14px 18px 18px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, var(--brand-soft) 0%, var(--accent-soft) 100%);
+  border: 1px solid var(--border);
+  z-index: 0;
 }
 
-.orbital-ring.ring-1 {
-  width: 370px;
-  height: 370px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.orbital-ring.ring-2 {
-  width: 440px;
-  height: 440px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border-style: solid;
-  opacity: 0.4;
-}
-
-.portrait-frame {
+.portrait-card-modern {
   position: relative;
-  z-index: 2;
-  width: 276px;
+  z-index: 1;
   background-color: var(--surface);
-  border: 3px solid var(--surface);
-  border-radius: 140px 140px 24px 24px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
   overflow: hidden;
   box-shadow: var(--shadow-lg);
 }
 
-.portrait-frame img {
+.portrait-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.portrait-img-wrap img {
   width: 100%;
-  height: 332px;
+  height: 360px;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center 16%;
+  display: block;
 }
 
-.portrait-caption {
-  background-color: var(--surface);
-  text-align: center;
-  padding: 0.6rem 0.75rem;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent);
-  border-top: 1px solid var(--border);
-}
-
-.float-card {
+.portrait-status-chip {
   position: absolute;
-  z-index: 3;
-  background-color: var(--card-glass);
-  backdrop-filter: blur(8px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 0.6rem 0.85rem;
-  box-shadow: var(--shadow-md);
-  min-width: 158px;
-  max-width: 195px;
-}
-
-.float-card-label {
-  display: flex;
+  top: 14px;
+  left: 14px;
+  display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
+  padding: 0.36rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(15, 25, 45, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 0.18rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
 }
 
-.gold-dot {
+.status-pulse {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: var(--accent);
-  flex-shrink: 0;
+  background-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.28);
 }
 
-.float-card-value {
+.portrait-meta-bar {
+  padding: 1.05rem 1.2rem 1.1rem;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.portrait-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.portrait-name {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 1.02rem;
+  font-weight: 800;
   color: var(--text);
-  line-height: 1.3;
 }
 
-.fc-1 { top: 6%; left: -24%; }
-.fc-2 { top: 14%; right: -24%; }
-.fc-3 { bottom: 20%; left: -26%; }
-.fc-4 { bottom: 8%; right: -22%; }
+.portrait-city {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.portrait-role-line {
+  font-size: 0.78rem;
+  color: var(--text-2);
+  margin-bottom: 0.85rem;
+  line-height: 1.45;
+}
+
+.portrait-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border);
+}
+
+.portrait-hl-item {
+  background-color: var(--surface-2);
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+}
+
+.portrait-hl-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--brand);
+  line-height: 1.25;
+}
+
+.portrait-hl-label {
+  font-size: 0.69rem;
+  color: var(--muted);
+  line-height: 1.3;
+  margin-top: 0.12rem;
+}
 
 /* ==========================================================================
    Affiliation / Competency Logo Strip
@@ -1412,6 +1437,25 @@ html[data-theme="dark"] .filter-btn.active {
   color: var(--accent);
 }
 
+.cert-thumb {
+  width: 112px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform var(--transition);
+}
+
+.cert-thumb:hover {
+  transform: scale(1.03);
+}
+
+.modal-dialog {
+  max-width: 780px;
+}
+
 .cert-meta {
   font-size: 0.8rem;
   color: var(--muted);
@@ -1649,13 +1693,8 @@ html[data-theme="dark"] .back-to-top {
   }
 
   .hero-visual {
-    padding: 1.5rem 0 2rem;
+    padding: 0.5rem 0 1rem;
   }
-
-  .fc-1 { left: -8%; }
-  .fc-2 { right: -8%; }
-  .fc-3 { left: -8%; }
-  .fc-4 { right: -8%; }
 
   .grid-3 {
     grid-template-columns: repeat(2, 1fr);
@@ -1726,26 +1765,26 @@ html[data-theme="dark"] .back-to-top {
     grid-template-columns: 1fr;
   }
 
-  .float-card {
-    position: static;
-    max-width: 100%;
-    min-width: 0;
-  }
-
-  .orbital-wrap {
+  .portrait-showcase {
     width: 100%;
   }
 
-  .orbital-ring {
-    display: none;
+  .portrait-backdrop {
+    inset: -8px -8px 10px 10px;
   }
 
-  .float-cards-mobile-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.65rem;
-    width: 100%;
-    margin-top: 1rem;
+  .portrait-img-wrap img {
+    height: 320px;
+  }
+
+  .cert-card {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .cert-thumb {
+    width: 100% !important;
+    height: auto !important;
   }
 
   .brand-name-text {

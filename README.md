@@ -1,18 +1,21 @@
 # Website Portofolio — Dinianti Marselia
 
-Website portofolio statis multi-halaman bergaya akademik & profesional (terinspirasi dari desain `adedavy.my.id`), dirancang khusus untuk **Dinianti Marselia** — Mahasiswi Teknik Informatika FTII UHAMKA dan *Project Delivery Management — IT Infrastructure, Security & Operations* di perbankan swasta, Jakarta.
+Website portofolio statis multi-halaman modern untuk **Dinianti Marselia** — Mahasiswi Teknik Informatika FTII UHAMKA dan *Project Delivery Management — IT Infrastructure, Security & Operations* di perbankan swasta, Jakarta.
 
 ## Struktur Halaman
-- `index.html` — Beranda (Hero + 4 floating cards, strip afiliasi/kompetensi, artikel terbaru, 6 bidang keahlian, CTA, footer)
-- `profil.html` — Biografi lengkap, info singkat, rekap & grafik pembacaan paper Academia.edu, rekan peneliti (*co-authors*)
+- `index.html` — Beranda (Hero bergaya modern dengan foto profil, strip afiliasi & kompetensi termasuk InSight 2025, 3 artikel terbaru, 6 bidang keahlian, banner CTA, footer)
+- `profil.html` — Biografi lengkap, kartu info singkat + avatar, rekap & grafik pembacaan paper Academia.edu (136 views, 5 bookmarks), serta rekan peneliti (*co-authors*)
 - `publikasi.html` — Daftar publikasi & working paper Academia.edu + konferensi InSight 2025 dengan filter & pencarian
 - `proyek.html` — Portofolio inisiatif IT Project Delivery, keamanan & data perbankan, serta proyek akademik
 - `artikel.html` (+ `artikel-eds-sox.html`, `artikel-tableau-mis.html`, `artikel-insight-2025.html`) — Artikel & ringkasan paper
-- `sertifikat.html` — Daftar sertifikat & pelatihan dengan filter kategori dan modal preview
-- `kontak.html` — Informasi kontak & formulir kirim pesan via email (`mailto:`)
+- `sertifikat.html` — Sertifikat resmi **Presenter InSight 2025 (No. 312/LPPMP/STF/2025)** dengan lightbox preview gambar penuh + fokus kompetensi
+- `kontak.html` — Informasi kontak (GitHub, Academia.edu, UHAMKA, Jakarta) & formulir kirim pesan via email (`mailto:`)
+- `vercel.json` — Konfigurasi `cleanUrls: true` agar URL di Vercel tampil rapi tanpa `.html`
 
-## Cara Mengganti Foto, Email & Data
-1. **Foto Profil**: Simpan foto Anda sebagai `assets/images/profile.jpg`, lalu ubah `assets/images/profile.svg` menjadi `assets/images/profile.jpg` di `index.html`.
-2. **Email & LinkedIn**: Buka `kontak.html`, lalu ganti `dinianti.marselia@email.com` (di kartu kontak dan atribut `data-recipient` pada `<form id="contactForm">`) dengan alamat email Anda.
-3. **Sertifikat**: Buka `sertifikat.html` dan ganti 3 kartu bertanda *(Slot Template)* dengan nama sertifikat, penerbit, tahun, dan deskripsi asli Anda.
-4. **Deploy Gratis**: Seluruh folder ini adalah HTML/CSS/JS murni, sehingga bisa langsung di-upload ke **GitHub Pages**, **Netlify**, **Vercel**, atau **Cloudflare Pages** (dan dihubungkan ke domain `.my.id` bila diinginkan).
+## Fitur Utama
+- **Light / Dark Mode** tersimpan otomatis di browser
+- **Multi-Bahasa** (`ID`, `EN`, `عربي` dengan dukungan RTL)
+- **Filter & Pencarian Interaktif** pada halaman Publikasi, Proyek, dan Sertifikat
+- **Lightbox Modal** untuk melihat gambar sertifikat ukuran penuh
+- **100% Static & Siap Deploy** di Vercel / GitHub Pages tanpa langkah build tambahan
+
